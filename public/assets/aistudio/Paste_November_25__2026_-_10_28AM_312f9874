@@ -1,0 +1,599 @@
+MASTER DIRECTIVE: TRANSFORM THE EXISTING PORTFOLIO INTO HARSHIL SOMISETTY'S PROFESSIONAL ENGINEERING PORTFOLIO
+You are working inside my EXISTING Google AI Studio portfolio application.
+Your task is to transform the current template into my complete, accurate, premium-quality personal portfolio.
+This is a CONTENT PERSONALIZATION AND QUALITY IMPROVEMENT TASK, NOT A REQUEST TO REBUILD THE WEBSITE.
+You must first inspect the existing project, understand its components, layout, design system, assets, routing, animations and current functionality. Then update it systematically.
+==================================================
+PART 1 — NON-NEGOTIABLE RULES
+ACCURACY IS MORE IMPORTANT THAN COMPLETENESS.
+I want my real information only. No fictional achievements, fake statistics, invented project results, fabricated experience, invented awards, imaginary organizations, fake certifications or fabricated links.
+Follow these rules strictly:
+Use only information explicitly supplied in this prompt or already present in the verified project files.
+Never invent missing information.
+Never assume that a project is deployed simply because its source code exists.
+Never claim a hackathon victory, award or ranking unless supporting evidence exists.
+Never convert a campus ambassador application or shortlist into a confirmed appointment.
+Never convert community participation into employment experience.
+Never invent certification dates, credential IDs or verification URLs.
+Never invent project URLs, GitHub repositories, deployment links or social profiles.
+Do not create fake testimonials, client logos, user counts, company partnerships or endorsements.
+Do not claim a project is production-ready unless it genuinely is.
+Do not claim technical proficiency in technologies that are only being explored.
+Do not use fabricated percentages, performance improvements, model accuracies or business impact metrics.
+If information is missing, use an internal placeholder such as:
+[ADD VERIFIED GITHUB URL]
+[ADD CERTIFICATION DATE]
+[VERIFY PROJECT DEPLOYMENT]
+[ADD OFFICIAL CREDENTIAL LINK]
+Do not publish these placeholders visibly in the finished website. Hide incomplete optional fields or use a clearly editable content configuration.
+Never make up content to fill empty space.
+==================================================
+PART 2 — PERSONAL IDENTITY
+Full name:
+Harshil Somisetty
+Professional identity:
+AI Engineer | Full-Stack Developer | Product Builder
+Primary professional positioning:
+Aspiring AI Engineer / Applied AI Engineer.
+Supporting identity:
+Full-Stack Software Developer and Product Builder.
+Primary tagline:
+Engineering Intelligence. Building Products. Creating Impact.
+Alternative supporting statement:
+From intelligent algorithms to complete software products, I build technology designed to solve meaningful problems.
+Location:
+Punjab, India.
+Email:
+harshilsetty2006@gmail.com
+Education:
+B.Tech in Computer Science and Engineering.
+University:
+Lovely Professional University, Punjab, India.
+Expected graduation:
+2028.
+Academic specialization:
+Artificial Intelligence and Machine Learning.
+Academic track:
+FastTrack Learner's Batch at LPU.
+Latest previously reported CGPA:
+8.22/10.
+Important academic distinction:
+I previously shared that approximately 22 students were selected from the 2024 ML batch for the FastTrack Learner's Batch.
+Present this as a selective academic track, not as a national or university-wide ranking.
+CGPA and selection details should remain editable and must be confirmed before publication if newer academic records are available.
+Additional academic interests:
+Machine Learning
+Deep Learning
+Computer Vision
+Natural Language Processing
+Data Structures and Algorithms
+Software Engineering
+Cloud Computing
+Generative AI
+==================================================
+PART 3 — PROFESSIONAL INTRODUCTION
+Use this as the foundation of my About section.
+I am Harshil Somisetty, a Computer Science and Engineering undergraduate at Lovely Professional University, specializing in Artificial Intelligence and Machine Learning.
+I am interested in building intelligent software products at the intersection of artificial intelligence, machine learning and full-stack engineering.
+My work focuses on taking technical concepts beyond theoretical experimentation and translating them into functional applications and practical solutions.
+I explore machine learning, computer vision, generative AI, retrieval-augmented generation, intelligent automation and full-stack product development.
+I enjoy working across the complete development lifecycle: understanding problems, designing solutions, developing models, engineering applications, integrating APIs and building usable interfaces.
+Outside engineering, I actively participate in technology communities, student initiatives and developer ecosystems.
+I believe strong engineers should combine technical fundamentals, experimentation, practical execution and product thinking.
+My goal is to become an AI Engineer capable of designing and building intelligent, reliable and useful software systems.
+Do not add unsupported personal stories, childhood claims, inspirational narratives or fabricated professional experience.
+==================================================
+PART 4 — TECHNICAL SKILLS
+Organize my technical skills into the following categories.
+PROGRAMMING:
+Python
+Java
+C
+JavaScript
+TypeScript
+AI AND MACHINE LEARNING:
+Machine Learning
+Deep Learning
+XGBoost
+Scikit-learn
+Predictive Analytics
+Model Evaluation
+GENERATIVE AI:
+Large Language Models
+Retrieval-Augmented Generation
+Prompt Engineering
+Gemini API
+AI-powered Applications
+AI Agents (learning and exploration)
+COMPUTER VISION:
+YOLOv8
+Object Detection
+Image Segmentation
+DeepLabV3+
+Geospatial Image Analysis
+FRONTEND:
+React
+Next.js
+HTML
+CSS
+Tailwind CSS
+BACKEND:
+Node.js
+Express.js
+FastAPI
+DATABASES:
+PostgreSQL
+SQL
+ChromaDB
+DEVELOPMENT AND TOOLS:
+Git
+GitHub
+Docker
+Streamlit
+REST APIs
+CLOUD:
+Oracle Cloud Infrastructure
+Microsoft Azure
+IMPORTANT:
+Do not display every technology with an expert-level rating.
+Do not invent skill percentages such as Python 95%, React 90% or AI 98%.
+Use simple categories, technology tags or experience-based groupings instead.
+Separate demonstrated technologies from technologies currently being explored.
+==================================================
+PART 5 — FEATURED PROJECTS
+Create an excellent project portfolio.
+The projects should be presented as engineering case studies, not generic cards with invented statistics.
+Each project should support:
+Project name.
+Short description.
+Problem statement.
+Proposed solution.
+My actual contribution.
+Technical stack.
+Implemented features.
+Current project status.
+GitHub repository.
+Live demonstration, if verified.
+Screenshots, if available.
+Technical architecture, where available.
+PROJECT 01: GEOAGRI-AI
+Category:
+AI / Machine Learning / Geospatial Intelligence.
+Project context:
+KPIT Sparkle 2027 project initiative.
+Description:
+GeoAgri-AI is an AI-powered agricultural intelligence initiative combining machine learning, terrain information and computer vision to support agricultural analysis and decision-making.
+Known technical work:
+XGBoost multiclass crop prediction.
+Model developed using 26 features.
+XGBoost configuration previously used: 100 estimators and maximum depth 4.
+Terrain dataset with 1,000 records and 9 attributes.
+YOLO-based object detection using oriented bounding boxes.
+Agricultural and geographical data processing.
+Additional known dataset information:
+YOLO dataset previously contained 740 images and 18,458 oriented bounding-box instances.
+Dataset inspection identified 198 out-of-bounds coordinates.
+Scene leakage was identified as an evaluation concern.
+Do not claim that all dataset issues are resolved.
+Do not invent crop prediction accuracy or deployment results.
+Present the project as ongoing unless its current repository confirms completion.
+PROJECT 02: AI-DRIVEN ARCHAEOLOGICAL SITE MAPPING
+Project context:
+Infosys Springboard Virtual Internship 6.0, Batch 13.
+Description:
+An AI-driven archaeological site mapping and monitoring system combining computer vision, geospatial information, environmental data and explainable machine learning.
+Known technical components:
+YOLOv8s object detection.
+DeepLabV3+ image segmentation.
+XGBoost erosion prediction.
+SHAP-based explainability.
+LLM-assisted contextual explanations.
+Streamlit dashboard.
+Terrain visualization.
+Geospatial analytics.
+Data export capabilities.
+Previously reported project result:
+Approximately 90.5% performance for the XGBoost erosion prediction component.
+Only display this result if the project's evaluation metric, dataset split and supporting experiment can be verified. Otherwise omit the percentage.
+Known geographical dataset coverage:
+Hampi: 41 scenes.
+Nalanda: 17 scenes.
+Khajuraho: 40 scenes.
+Pattadakal: 30 scenes.
+Total: 128 scenes.
+Technical stack:
+Python, YOLOv8, DeepLabV3+, XGBoost, SHAP, LLMs, Streamlit and geospatial processing.
+GitHub project family previously shared:
+Archaeological-Site-Mapping-AI-V4
+Archaeological-Site-Mapping-AI-V2
+GitHub username:
+harshilsetty.
+Do not invent repository URLs.
+Do not publicly expose confidential datasets, restricted artifacts or sensitive internship materials.
+PROJECT 03: SMART-RMS
+Category:
+AI / RAG / NLP / Full-Stack Systems.
+Collaboration:
+Shivansh Gupta.
+Description:
+An intelligent Request Management System designed to improve institutional request processing through AI-assisted retrieval and natural language understanding.
+Core principle:
+AI assists. Humans decide.
+Known technical work:
+Retrieval-Augmented Generation.
+Natural Language Processing.
+ChromaDB-based retrieval.
+Grounded information retrieval.
+Human-in-the-loop decision-making.
+Validation and testing.
+Model and workflow experimentation.
+Backend operational workflow.
+Previously reported engineering context:
+109 backend tests were passing locally at one development stage.
+Do not display this test count unless the current repository and test results confirm it.
+Do not claim that the system has been adopted institution-wide or deployed in production without evidence.
+PROJECT 04: PREPPILOT AI / CODEPILOT AI
+Description:
+An AI-powered coding interview preparation and developer assistance platform.
+Previously discussed technical stack:
+React.
+Tailwind CSS.
+Node.js.
+Express.js.
+PostgreSQL.
+Gemini 2.5 Flash.
+Previously discussed features:
+AI-assisted coding interview preparation.
+Resume-oriented preparation workflows.
+Analytics.
+Learning progress.
+Streak tracking.
+There are two names previously used for this project: PrepPilot AI and CodePilot AI.
+Inspect the available repository and existing project documentation to establish the canonical project name before publishing.
+Do not invent additional features or claim deployment without verification.
+PROJECT 05: VOTESNAP
+Description:
+A digital voting application project.
+The detailed implementation, architecture, feature set and repository URL have not been supplied in this brief.
+Only include a minimal project entry if a real project repository or documentation exists.
+Do not invent security guarantees or election integrity claims.
+PROJECT 06: BR-HIREFLOW
+Project context:
+Broadridge hackathon ecosystem.
+Description:
+A recruitment and hiring workflow-oriented project.
+The precise implementation, project outcome, personal contribution and repository details must be verified from existing project files before publication.
+Do not invent AI capabilities, recruitment metrics or hackathon results.
+OTHER PROJECTS:
+Additional previously mentioned projects include:
+AURA portfolio application.
+n8n-based restaurant chatbot.
+Other AI and full-stack experiments.
+Do not automatically promote these to featured projects.
+Include them only if supporting source code, documentation or screenshots are available.
+PROJECT DISPLAY PRIORITY:
+GeoAgri-AI.
+AI-Driven Archaeological Site Mapping.
+Smart-RMS.
+PrepPilot AI / CodePilot AI.
+Other verified projects.
+The first three should receive the strongest visual emphasis.
+==================================================
+PART 6 — CERTIFICATIONS AND CREDENTIALS
+Create a premium certification gallery.
+Use official credential names wherever they can be confirmed from credential records.
+MICROSOFT:
+Previously shared completed credentials:
+DP-700.
+DP-800.
+Microsoft Certified: SQL AI Developer Associate.
+ORACLE:
+Previously shared completed credentials:
+Oracle Cloud Infrastructure AI Foundations Associate.
+Oracle Cloud Infrastructure Generative AI Professional.
+MCKINSEY & COMPANY:
+McKinsey Forward Program — Completed.
+IMPORTANT CREDENTIAL RULES:
+There are three Microsoft credentials, two Oracle credentials and one completed McKinsey program.
+Do not combine them into a single certification.
+Do not invent credential dates.
+Do not invent credential IDs.
+Do not fabricate badge URLs.
+Do not invent examination scores.
+Do not claim additional certifications.
+Verify the exact current official titles from available credential records before publication.
+Each credential card should display:
+Issuing organization.
+Official title.
+Completion status.
+Completion date, only if available.
+Official verification URL, only if available.
+Credential logo, using legitimate assets.
+Never use fabricated certificate images.
+==================================================
+PART 7 — LEADERSHIP AND COMMUNITY INVOLVEMENT
+This section is important.
+Present my technology community involvement as a separate professional section.
+GOOGLE STUDENT AMBASSADOR — 2026
+Program:
+Google Student Ambassador Program 2026.
+Known context:
+GID 676.
+Participated in Gemini Game Night on April 28, 2026.
+Engaged with Google's student technology ecosystem.
+Participated in campus AI-related community activities.
+Do not invent an official Google employment relationship.
+UIPath STUDENT DEVELOPER COMMUNITY — LPU
+Role:
+Founder / Community Initiator.
+Known context:
+I initiated the establishment of the UiPath Student Developer Community at LPU after receiving approval.
+Known initiative:
+Automate Campus Quest, associated with October 24, 2026.
+Do not invent membership numbers, event attendance or outcomes.
+OSCG'26
+Role:
+State Lead — Punjab.
+Previously described as an ongoing role in my professional profile.
+Use the exact organization name and official expansion only after verification.
+PERPLEXITY
+Role:
+Campus Ambassador.
+Present as a student ambassador role, not employment.
+CAPGEMINI BRAND QUEST
+Role:
+Point of Contact.
+Present the actual coordination role without inventing campaign performance.
+CAMPUS XPRESS — LPU
+A student WhatsApp community initiative previously reported to have approximately 450 members.
+Only publish the approximate membership number if it is still accurate and can be confirmed.
+HACKDAYS LPU
+Known context:
+MLH-approved hackathon.
+Associated with AWS Student Builder Group.
+Scheduled for December 3, 2026.
+Gemini AI-focused.
+Approximately 30 selected application-based seats.
+As of November 24, 2026, this event is upcoming.
+Present it as event organizing/community involvement only to the extent that my personal responsibilities are verified.
+Do not claim the event has already happened.
+OTHER COMMUNITY ACTIVITY:
+Gemini Game Night, April 28, 2026.
+Only include actual participation and activities supported by records.
+Do not invent attendance, sponsorship or certificates.
+==================================================
+PART 8 — ACHIEVEMENTS
+Build an achievement timeline using verified milestones.
+Known milestones:
+Selection for LPU's FastTrack Learner's Batch.
+Completion of Microsoft DP-700 credential.
+Completion of Microsoft DP-800 credential.
+Completion of Microsoft SQL AI Developer Associate credential.
+Completion of Oracle AI Foundations Associate.
+Completion of Oracle Generative AI Professional.
+Completion of McKinsey Forward Program.
+Google Student Ambassador 2026.
+UiPath Student Developer Community initiative at LPU.
+OSCG'26 State Lead — Punjab.
+Infosys Springboard Virtual Internship 6.0, Batch 13.
+GeoAgri-AI project initiative for KPIT Sparkle 2027.
+IMPORTANT:
+These are a combination of selections, certifications, roles, completed programs and project initiatives.
+Do not label all of them as awards.
+Do not invent trophies, placements, prize money or rankings.
+Organize them into:
+Certifications.
+Academic distinctions.
+Leadership appointments.
+Internship and project experience.
+Community initiatives.
+==================================================
+PART 9 — EXPERIENCE AND TECHNICAL ENGAGEMENT
+Create a section called Experience & Technical Engagement.
+Include the Infosys Springboard Virtual Internship 6.0, Batch 13, with the archaeological mapping project.
+Include verified community and leadership roles separately.
+Do not fabricate employment dates, salaries, job titles or professional employment history.
+Do not present academic projects as paid industry employment.
+==================================================
+PART 10 — PROFESSIONAL PROFILES
+Create a clean professional social profile section.
+Known details:
+Name:
+Harshil Somisetty.
+GitHub username:
+harshilsetty.
+LinkedIn:
+Previously shared audience of approximately 3,000 followers. This is an approximate historical figure and must be updated before display.
+Email:
+harshilsetty2006@gmail.com.
+Existing portfolio domain:
+harshilsomisettyportfolio.netlify.app.
+Other profiles:
+Microsoft Learn.
+Credly.
+GitHub.
+LinkedIn.
+Do not fabricate URLs.
+Use editable configuration fields for all links that are not supplied.
+Do not generate social media activity or contribution statistics.
+==================================================
+PART 11 — CAREER DIRECTION
+My primary career direction is:
+AI Engineer / Applied AI Engineer.
+Related areas:
+Generative AI.
+Machine Learning Engineering.
+LLM Applications.
+RAG Systems.
+AI Agents.
+Computer Vision.
+AI-powered Automation.
+Full-Stack Engineering.
+Scalable Software Products.
+My professional objective:
+To develop strong engineering fundamentals, build reliable end-to-end AI products and contribute to meaningful software systems through practical industry experience and collaborative engineering.
+I am interested in internship opportunities, AI engineering opportunities and meaningful technical collaborations.
+Do not claim that I am already employed as an AI Engineer.
+Use language such as aspiring AI Engineer or AI-focused Computer Science student.
+==================================================
+PART 12 — CONTACT SECTION
+Heading:
+Let's Build Something Meaningful.
+Description:
+I enjoy connecting with developers, AI engineers, founders, recruiters and technology enthusiasts.
+Whether it is an AI project, a technical collaboration, an internship opportunity or an interesting engineering conversation, I am always open to meaningful connections.
+Email:
+harshilsetty2006@gmail.com
+Location:
+Punjab, India.
+LinkedIn and GitHub:
+Use editable verified links.
+Include:
+Email contact action.
+LinkedIn profile link.
+GitHub profile link.
+Resume download, only when a real resume file is provided.
+==================================================
+PART 13 — VISUAL AND DESIGN DIRECTION
+IMPORTANT:
+Inspect the current website first.
+Preserve its existing visual language wherever possible.
+The desired overall identity is:
+Premium.
+Minimal.
+Modern.
+Technical.
+Editorial.
+Sophisticated.
+Engineering-focused.
+Avoid:
+Generic student portfolio appearance.
+Excessive gradient backgrounds.
+Childish gamification.
+Unnecessary floating cards.
+Excessive neon effects.
+Random animations.
+Excessive technology logos.
+Fake terminal output.
+Fake system metrics.
+Fake loading dashboards.
+Fake visitor counters.
+The website should communicate the identity of an emerging AI engineer and product builder.
+Preserve existing:
+Navigation.
+Routing.
+Responsive layouts.
+Theme switching.
+Animation systems.
+Existing reusable components.
+Functional buttons.
+Existing project architecture.
+Improve visual consistency only where necessary.
+HERO SECTION:
+Make my name and professional positioning immediately visible.
+Use:
+HARSHIL SOMISETTY
+AI ENGINEER.
+FULL-STACK DEVELOPER.
+PRODUCT BUILDER.
+Tagline:
+Engineering Intelligence. Building Products. Creating Impact.
+Include:
+Professional portrait or existing approved avatar.
+Short professional introduction.
+Explore Projects action.
+Contact action.
+Resume action, if a valid resume is available.
+Do not generate a fake photograph of me.
+Use the actual supplied portrait or existing approved 3D avatar asset.
+PROJECT SECTION:
+Use high-quality project visuals.
+Where genuine screenshots are unavailable, create tasteful abstract project visuals that do not pretend to be screenshots of an operational product.
+Use consistent project card proportions.
+Each project should have a detailed view or case-study page if the existing architecture supports it.
+CERTIFICATION SECTION:
+Use legitimate organization logos and genuine credential badges.
+Do not create artificial certificate images.
+ABOUT SECTION:
+Make it personal, concise and engineering-focused.
+SKILLS SECTION:
+Use categorized technology groups rather than fabricated proficiency percentages.
+LEADERSHIP SECTION:
+Use a timeline or editorial organization-based layout.
+CONTACT SECTION:
+Make contact actions easy to discover.
+==================================================
+PART 14 — IMPLEMENTATION REQUIREMENTS
+Before editing:
+Inspect the entire existing application.
+Identify the frontend framework.
+Identify the entry point and routing system.
+Identify existing page sections and reusable components.
+Identify all placeholder content.
+Identify all existing images and assets.
+Identify existing theme and animation logic.
+Identify the existing data structure.
+Then:
+Replace template identity with my actual information.
+Replace placeholder projects with verified project descriptions.
+Replace demo certificates with genuine credential information.
+Replace fake experience with real leadership and technical engagement.
+Add the achievements timeline.
+Add professional profile links where verified.
+Update the About section.
+Update the contact section.
+Preserve the existing design and functionality.
+Make the information easy to maintain through centralized content configuration where appropriate.
+Do not unnecessarily rewrite existing working components.
+Do not delete functional features merely to simplify implementation.
+Do not break the current project.
+==================================================
+PART 15 — FINAL QUALITY ASSURANCE
+After implementation, verify:
+Every personal name is correct.
+My professional identity is consistent.
+Education information is correct.
+CGPA is not outdated or misrepresented.
+Every certification is genuine.
+Every role is accurately represented.
+No application or shortlist is presented as a confirmed appointment.
+No project claims exceed available evidence.
+No fabricated accuracy or performance statistics exist.
+No broken links exist.
+No fake deployment URLs exist.
+No fake testimonials exist.
+No fake experience exists.
+All navigation works.
+All buttons work.
+All animations work.
+The website is responsive.
+The existing theme system works.
+Images load correctly.
+Contact actions work.
+Resume download works only if an actual resume file is connected.
+Create a final internal verification checklist identifying:
+Information successfully integrated.
+Information that still requires my confirmation.
+Missing URLs and credentials.
+Project details requiring repository verification.
+Any features that could not be preserved.
+Do not silently invent missing data to complete the website.
+==================================================
+FINAL OBJECTIVE
+The final website must feel like the professional portfolio of an ambitious AI-focused engineer who builds real software, experiments with intelligent systems, participates in developer communities and thinks beyond classroom assignments.
+It must be credible to:
+Technical recruiters.
+AI engineering hiring managers.
+Software engineering hiring managers.
+Startup founders.
+Hackathon organizers.
+Technology communities.
+Potential collaborators.
+My projects must demonstrate capability.
+My certifications must establish verified learning.
+My leadership must demonstrate initiative.
+My portfolio must communicate engineering identity.
+Do not optimize for looking impressive through inflated numbers.
+Optimize for authenticity, technical depth, clarity, usability and professional credibility.
+FIRST INSPECT THE EXISTING APPLICATION, THEN IMPLEMENT THE PERSONALIZATION.
+Do not rebuild the application from scratch.
